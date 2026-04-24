@@ -1,0 +1,23 @@
+.player-controls {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(0.12rem, 1vw, 0.5rem);
+  width: min(100%, 32rem);
+  margin-inline: auto;
+  padding-block: 0.2rem;
+}
+
+.step-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-icon__badge {
+  position: absolute;
+  bottom: 0.44rem;
+  font-size: 0.68rem;
+  font-weight: 800;
+}

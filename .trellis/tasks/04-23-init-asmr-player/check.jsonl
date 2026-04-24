@@ -1,0 +1,13 @@
+{"file": ".agents/skills/finish-work/SKILL.md", "reason": "Finish work checklist"}
+{"file": ".agents/skills/check/SKILL.md", "reason": "Code quality check spec"}
+{"file": ".trellis\\spec\\frontend\\directory-structure.md", "reason": "Verify file layout follows feature-oriented structure"}
+{"file": ".trellis\\spec\\frontend\\state-management.md", "reason": "Verify a single source of truth for player state"}
+{"file": ".trellis\\spec\\frontend\\type-safety.md", "reason": "Verify imported file and metadata typing remains safe"}
+{"file": ".trellis\\spec\\frontend\\hook-guidelines.md", "reason": "Verify media hooks clean up side effects"}
+{"file": "UI示意图.png", "reason": "Compare layout structure against the design reference"}
+{"file": ".trellis\\spec\\frontend\\component-guidelines.md", "reason": "Verify component composition and control accessibility"}
+{"file": ".trellis\\spec\\frontend\\quality-guidelines.md", "reason": "Verify manual QA and build expectations"}
+{"file": ".trellis\\spec\\backend\\directory-structure.md", "reason": "Check Tauri backend file layout"}
+{"file": ".trellis\\spec\\backend\\index.md", "reason": "Check Tauri backend conventions"}
+{"file": ".trellis\\spec\\backend\\error-handling.md", "reason": "Check Rust startup and plugin error handling"}
+{"file": ".trellis\\spec\\backend\\quality-guidelines.md", "reason": "Check desktop shell quality constraints"}

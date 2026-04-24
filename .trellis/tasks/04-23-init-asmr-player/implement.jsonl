@@ -1,0 +1,15 @@
+{"file": ".trellis/workflow.md", "reason": "Project workflow and conventions"}
+{"file": ".trellis/spec/frontend/index.md", "reason": "Frontend development guide"}
+{"file": ".trellis\\spec\\frontend\\directory-structure.md", "reason": "Frontend module layout for the player app"}
+{"file": ".trellis\\spec\\frontend\\component-guidelines.md", "reason": "Component composition and accessibility rules"}
+{"file": ".trellis\\spec\\frontend\\type-safety.md", "reason": "TypeScript rules for imported audio metadata and UI state"}
+{"file": ".trellis\\spec\\frontend\\hook-guidelines.md", "reason": "Playback hooks and browser media side-effect rules"}
+{"file": ".trellis\\spec\\frontend\\state-management.md", "reason": "Shared player state ownership rules"}
+{"file": "UI示意图.png", "reason": "Primary UI reference for the player screen"}
+{"file": ".trellis\\spec\\frontend\\quality-guidelines.md", "reason": "MVP quality and manual QA requirements"}
+{"file": ".trellis\\spec\\guides\\code-reuse-thinking-guide.md", "reason": "Avoid duplicating player control and formatting logic"}
+{"file": ".trellis\\spec\\guides\\cross-layer-thinking-guide.md", "reason": "Track file import to playback UI boundaries"}
+{"file": ".trellis\\spec\\backend\\index.md", "reason": "Backend conventions for the Tauri desktop shell"}
+{"file": ".trellis\\spec\\backend\\error-handling.md", "reason": "Native startup and plugin error rules"}
+{"file": ".trellis\\spec\\backend\\directory-structure.md", "reason": "Tauri Rust file layout and ownership"}
+{"file": ".trellis\\spec\\backend\\quality-guidelines.md", "reason": "Desktop shell quality requirements"}

@@ -1,0 +1,16 @@
+.player-timeline {
+  display: grid;
+  gap: 0.7rem;
+  width: min(100%, 40rem);
+  margin-inline: auto;
+}
+
+.player-timeline__times {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--color-muted-strong);
+  font-size: 0.88rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
